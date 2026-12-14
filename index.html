@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HEYTOR IMPORTS — camisas de futebol para vestir sua paixão.">
+  <title>HEYTOR IMPORTS | Vista sua paixão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="HEYTOR IMPORTS - Início">
+        <svg class="brand-mark" viewBox="0 0 64 72" role="img" aria-label="Escudo HEYTOR IMPORTS">
+          <path d="M32 3 57 12v21c0 17-10 28-25 36C17 61 7 50 7 33V12L32 3Z" fill="#10B981"/>
+          <path d="M32 9 51 16v17c0 13-7 22-19 29-12-7-19-16-19-29V16L32 9Z" fill="#111827"/>
+          <path d="m18 24 8-5 6 5 6-5 8 5-4 8H22l-4-8Z" fill="#fff"/>
+          <path d="M22 36h20v5H22zM25 45h14v4H25z" fill="#10B981"/>
+          <path d="m28 31 4-4 4 4-4 4-4-4Z" fill="#fff"/>
+        </svg>
+        <span class="brand-copy"><strong>HEYTOR <em>IMPORTS</em></strong><small>VISTA SUA PAIXÃO</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#inicio">Início</a>
+        <a href="#catalogo" data-filter-link="brasileiro">Times Brasileiros</a>
+        <a href="#catalogo" data-filter-link="europeu">Times Europeus</a>
+        <a href="#suporte">Suporte</a>
+      </nav>
+      <button class="cart-trigger" id="openCart" aria-label="Abrir carrinho">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.1 11.1a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L21 7H6M10 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>
+        <span>Carrinho</span><b id="cartCount">0</b>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Ofertas em destaque">
+      <div class="hero-track" id="heroTrack">
+        <article class="hero-slide slide-one active">
+          <div class="hero-content">
+            <span class="eyebrow">NOVA TEMPORADA • 2026/27</span>
+            <h1>OS GRANDES<br><span>MANTOS</span> CHEGARAM.</h1>
+            <p>Lançamentos europeus para quem vive futebol. Frete grátis em compras selecionadas.</p>
+            <a class="btn btn-primary" href="#catalogo">VER COLEÇÃO <span>→</span></a>
+          </div><div class="hero-stamp">2026<br><b>27</b></div>
+        </article>
+        <article class="hero-slide slide-two">
+          <div class="hero-content">
+            <span class="eyebrow">PAIXÃO NACIONAL</span>
+            <h1>O BRASILEIRÃO<br><span>É NOSSO.</span></h1>
+            <p>Vista as cores do seu time e leve sua torcida para qualquer lugar.</p>
+            <a class="btn btn-primary" href="#catalogo" data-filter-link="brasileiro">ESCOLHER MEU TIME <span>→</span></a>
+          </div><div class="hero-stamp">BR<br><b>⚽</b></div>
+        </article>
+        <article class="hero-slide slide-three">
+          <div class="hero-content">
+            <span class="eyebrow">CONDIÇÃO ESPECIAL</span>
+            <h1>NO PIX TEM<br><span>10% OFF.</span></h1>
+            <p>Economize no pagamento via Pix. Confira os produtos e aproveite.</p>
+            <a class="btn btn-primary" href="#catalogo">COMPRAR AGORA <span>→</span></a>
+          </div><div class="hero-stamp">PIX<br><b>-10%</b></div>
+        </article>
+      </div>
+      <button class="hero-arrow prev" id="prevSlide" aria-label="Slide anterior">‹</button>
+      <button class="hero-arrow next" id="nextSlide" aria-label="Próximo slide">›</button>
+      <div class="hero-dots" id="heroDots" aria-label="Selecionar slide"></div>
+    </section>
+
+    <section class="benefits">
+      <div><span>↗</span><p><b>Compra protegida</b><small>Segurança em cada etapa</small></p></div>
+      <div><span>✦</span><p><b>Qualidade selecionada</b><small>Modelos para torcer com estilo</small></p></div>
+      <div><span>▣</span><p><b>Suporte próximo</b><small>Atendimento pelo WhatsApp</small></p></div>
+    </section>
+
+    <section class="catalog section-wrap" id="catalogo">
+      <div class="section-heading">
+        <div><span class="eyebrow dark">ESCOLHA SEU MANTO</span><h2>CATÁLOGO <span>DE CAMISAS</span></h2></div>
+        <p>Encontre o uniforme que representa sua paixão.</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filtrar produtos">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="brasileiro">Times Brasileiros</button>
+        <button class="filter-btn" data-filter="europeu">Times Europeus</button>
+      </div>
+
+      <!-- Produtos editáveis: substitua o src de cada img pela foto real do produto. -->
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="brasileiro" data-id="flamengo-home">
+          <div class="product-image"><span class="product-tag">DESTAQUE</span><img src="https://static.netshoes.com.br/produtos/camisa-flamengo-iii-2627-sn-torcedor-adidas-masculina/16/FBA-86A7-016/FBA-86A7-016_zoom1.jpg?ts=1786101615&ims=1088x" alt="Camisa titular do Flamengo" loading="lazy"></div>
+          <div class="product-info"><span class="team-label">FLAMENGO • BRASIL</span><h3>Camisa Flamengo I 26/27 Torcedor</h3><p class="old-price">R$ 299,90</p><div class="price-row"><strong>R$ 219,90</strong><span>10% OFF no Pix*</span></div>
+            <label class="size-label">Tamanho <select class="size-select" aria-label="Tamanho Flamengo"><option value="P">P</option><option value="M">M</option><option value="G">G</option><option value="GG">GG</option></select></label><button class="btn add-btn" data-add="flamengo-home">ADICIONAR AO CARRINHO</button></div>
+        </article>
+        <article class="product-card" data-category="brasileiro" data-id="vasco-home">
+          <div class="product-image"><img src="https://acdn-us.mitiendanube.com/stores/002/935/203/products/camisa-vasco-da-gama-preta-titular-2026-2027-3s-3e3d9d52a6df94578817748900070944-480-0.webp" alt="Camisa do Vasco" loading="lazy"></div>
+          <div class="product-info"><span class="team-label">VASCO • BRASIL</span><h3>Camisa Vasco I 26/27 Torcedor</h3><p class="old-price">R$ 289,90</p><div class="price-row"><strong>R$ 209,90</strong><span>10% OFF no Pix*</span></div>
+            <label class="size-label">Tamanho <select class="size-select" aria-label="Tamanho Vasco"><option>P</option><option>M</option><option>G</option><option>GG</option></select></label><button class="btn add-btn" data-add="vasco-home">ADICIONAR AO CARRINHO</button></div>
+        </article>
+        <article class="product-card" data-category="brasileiro" data-id="palmeiras-home">
+          <div class="product-image"><img src="https://francoimports.com.br/cdn/shop/files/Camisa_Palmeiras_Verde_Oficial_em_Estudio_1600x.png?v=1796836885" alt="Camisa do Palmeiras" loading="lazy"></div>
+          <div class="product-info"><span class="team-label">PALMEIRAS • BRASIL</span><h3>Camisa Palmeiras I 26/27 Torcedor</h3><p class="old-price">R$ 299,90</p><div class="price-row"><strong>R$ 219,90</strong><span>10% OFF no Pix*</span></div>
+            <label class="size-label">Tamanho <select class="size-select" aria-label="Tamanho Palmeiras"><option>P</option><option>M</option><option>G</option><option>GG</option></select></label><button class="btn add-btn" data-add="palmeiras-home">ADICIONAR AO CARRINHO</button></div>
+        </article>
+        <article class="product-card" data-category="brasileiro" data-id="corinthians-home">
+          <div class="product-image"><img src="https://pedidoatacado.com/wp-content/uploads/2026/04/nthians-titular-26-27-torcedor-700x700.jpeg" alt="Camisa do Corinthians" loading="lazy"></div>
+          <div class="product-info"><span class="team-label">CORINTHIANS • BRASIL</span><h3>Camisa Corinthians I 26/27 Torcedor</h3><p class="old-price">R$ 289,90</p><div class="price-row"><strong>R$ 214,90</strong><span>10% OFF no Pix*</span></div>
+            <label class="size-label">Tamanho <select class="size-select" aria-label="Tamanho Corinthians"><option>P</option><option>M</option><option>G</option><option>GG</option></select></label><button class="btn add-btn" data-add="corinthians-home">ADICIONAR AO CARRINHO</button></div>
+        </article>
+        <article class="product-card" data-category="europeu" data-id="real-home">
+          <div class="product-image"><span class="product-tag">LANÇAMENTO</span><img src="https://th.bing.com/th/id/OIP.gY3VZsoIs4RxO89BitRWnAHaHa?w=220&h=220&c=7&r=0&o=7&pid=1.7&rm=3" alt="Camisa do Real Madrid" loading="lazy"></div>
+          <div class="product-info"><span class="team-label">REAL MADRID • ESPANHA</span><h3>Camisa Real Madrid I 26/27 Torcedor</h3><p class="old-price">R$ 329,90</p><div class="price-row"><strong>R$ 249,90</strong><span>10% OFF no Pix*</span></div>
+            <label class="size-label">Tamanho <select class="size-select" aria-label="Tamanho Real Madrid"><option>P</option><option>M</option><option>G</option><option>GG</option></select></label><button class="btn add-btn" data-add="real-home">ADICIONAR AO CARRINHO</button></div>
+        </article>
+        <article class="product-card" data-category="europeu" data-id="barcelona-home">
+          <div class="product-image"><img src="https://th.bing.com/th/id/OIF.vQVsB8OECgIdE7srBN7DNw?w=220&h=220&c=7&r=0&o=7&pid=1.7&rm=3" alt="Camisa do Barcelona" loading="lazy"></div>
+          <div class="product-info"><span class="team-label">BARCELONA • ESPANHA</span><h3>Camisa Barcelona I 26/27 Torcedor</h3><p class="old-price">R$ 329,90</p><div class="price-row"><strong>R$ 249,90</strong><span>10% OFF no Pix*</span></div>
+            <label class="size-label">Tamanho <select class="size-select" aria-label="Tamanho Barcelona"><option>P</option><option>M</option><option>G</option><option>GG</option></select></label><button class="btn add-btn" data-add="barcelona-home">ADICIONAR AO CARRINHO</button></div>
+        </article>
+        <article class="product-card" data-category="europeu" data-id="city-home">
+          <div class="product-image"><img src="https://th.bing.com/th?id=OIF.JbcYq%2ft84ZrklY949vU%2b6Q&w=203&h=204&c=7&r=0&o=7&pid=1.7&rm=3" alt="Camisa do Manchester City" loading="lazy"></div>
+          <div class="product-info"><span class="team-label">MANCHESTER CITY • INGLATERRA</span><h3>Camisa Manchester City I 26/27</h3><p class="old-price">R$ 319,90</p><div class="price-row"><strong>R$ 239,90</strong><span>10% OFF no Pix*</span></div>
+            <label class="size-label">Tamanho <select class="size-select" aria-label="Tamanho Manchester City"><option>P</option><option>M</option><option>G</option><option>GG</option></select></label><button class="btn add-btn" data-add="city-home">ADICIONAR AO CARRINHO</button></div>
+        </article>
+        <article class="product-card" data-category="europeu" data-id="psg-home">
+          <div class="product-image"><img src="https://th.bing.com/th?id=OIF.2bUPS4WL8PnJ00P%2bKMbVOg&w=176&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Camisa do Paris Saint-Germain" loading="lazy"></div>
+          <div class="product-info"><span class="team-label">PSG • FRANÇA</span><h3>Camisa PSG I 26/27 Torcedor</h3><p class="old-price">R$ 319,90</p><div class="price-row"><strong>R$ 239,90</strong><span>10% OFF no Pix*</span></div>
+            <label class="size-label">Tamanho <select class="size-select" aria-label="Tamanho PSG"><option>P</option><option>M</option><option>G</option><option>GG</option></select></label><button class="btn add-btn" data-add="psg-home">ADICIONAR AO CARRINHO</button></div>
+        </article>
+      </div>
+      <p class="catalog-note">*Desconto ilustrativo. Confirme as condições comerciais antes de publicar a loja.</p>
+    </section>
+
+    <section class="support-section" id="suporte">
+      <div class="section-wrap">
+        <div class="section-heading light-heading"><div><span class="eyebrow">PRECISA DE AJUDA?</span><h2>ESTAMOS <span>COM VOCÊ.</span></h2></div><p>Conte com a equipe HEYTOR IMPORTS.</p></div>
+        <div class="support-grid">
+          <div class="faq-column">
+            <h3>DÚVIDAS FREQUENTES</h3>
+            <details class="faq-item"><summary>Qual é o prazo de entrega?</summary><p>O prazo depende do CEP e da modalidade de envio. Informe seu endereço no checkout para receber uma estimativa. Neste modelo demonstrativo, o cálculo de frete ainda não está integrado.</p></details>
+            <details class="faq-item"><summary>Como escolher o tamanho correto?</summary><p>Consulte a tabela de medidas do fabricante e compare com uma camisa que você já utiliza. As medidas podem variar conforme o modelo.</p></details>
+            <details class="faq-item"><summary>Como funciona a política de trocas?</summary><p>As regras e prazos devem seguir a legislação aplicável e a política oficial da loja. Entre em contato com o atendimento antes de enviar qualquer produto.</p></details>
+          </div>
+          <div class="contact-card">
+            <h3>FALE COM A GENTE</h3>
+            <p>Preencha os dados e abra uma conversa com nosso atendimento pelo WhatsApp.</p>
+            <form id="supportForm">
+              <label>Nome<input name="name" required placeholder="Seu nome"></label>
+              <label>E-mail<input name="email" type="email" required placeholder="voce@email.com"></label>
+              <label>Número do pedido <small>(se houver)</small><input name="order" placeholder="Ex.: HI-1024"></label>
+              <label>Mensagem<textarea name="message" required rows="3" placeholder="Como podemos ajudar?"></textarea></label>
+              <button class="btn btn-primary" type="submit">ENVIAR MENSAGEM</button>
+            </form>
+            <div class="service-hours"><b>Horário de atendimento</b><span>Segunda a sexta, das 9h às 18h</span><a href="https://wa.me/5532999688106?text=Ol%C3%A1%21%20Preciso%20de%20suporte%20da%20HEYTOR%20IMPORTS." target="_blank" rel="noopener">Chamar no WhatsApp →</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid section-wrap">
+      <div class="footer-brand"><a class="brand" href="#inicio"><svg class="brand-mark" viewBox="0 0 64 72" aria-hidden="true"><path d="M32 3 57 12v21c0 17-10 28-25 36C17 61 7 50 7 33V12L32 3Z" fill="#10B981"/><path d="M32 9 51 16v17c0 13-7 22-19 29-12-7-19-16-19-29V16L32 9Z" fill="#111827"/><path d="M18 24 26 19l6 5 6-5 8 5-4 8H22l-4-8Z" fill="#fff"/><path d="M22 36h20v5H22zM25 45h14v4H25z" fill="#10B981"/></svg><span class="brand-copy"><strong>HEYTOR <em>IMPORTS</em></strong><small>VISTA SUA PAIXÃO</small></span></a><p>Futebol é mais que um jogo. É identidade, história e paixão.</p></div>
+      <div><h4>INSTITUCIONAL</h4><a href="#suporte">Atendimento</a><a href="#suporte">Trocas e devoluções</a><a href="#suporte">Perguntas frequentes</a></div>
+      <div><h4>LOJA</h4><a href="#catalogo">Times brasileiros</a><a href="#catalogo">Times europeus</a><a href="#catalogo">Lançamentos</a></div>
+      <div><h4>SEGURANÇA</h4><p class="security-mark">✓ COMPRA SEGURA</p><p class="security-mark">▦ PAGAMENTO VIA PIX</p><p class="footer-small">Ambiente demonstrativo. Integrações de pagamento e proteção devem ser configuradas antes da operação.</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 HEYTOR IMPORTS. Todos os direitos reservados.</span><span>Feito para quem vive futebol. ⚽</span></div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5532999688106?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .5A15.3 15.3 0 0 0 2.8 23.5L1 31l7.7-1.8A15.5 15.5 0 1 0 16 .5Zm0 27.8c-2.3 0-4.5-.6-6.4-1.8l-.5-.3-4.6 1.1 1.2-4.5-.3-.5A12.5 12.5 0 1 1 16 28.3Zm6.9-9.4c-.4-.2-2.3-1.1-2.7-1.2-.4-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.4-.2.3-.4.3-.8.1-.4-.2-1.7-.6-3.2-2-1.2-1-2-2.3-2.2-2.7-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1.1.5-.4.4-1.4 1.3-1.4 3.2s1.4 3.7 1.6 4c.2.3 2.8 4.3 6.8 6 .9.4 1.6.6 2.2.8.9.3 1.8.2 2.4.1.8-.1 2.3-.9 2.6-1.8.3-.9.3-1.6.2-1.8-.1-.2-.4-.3-.8-.5Z"/></svg>
+  </a>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow dark">SUA SELEÇÃO</span><h2>MEU CARRINHO</h2></div><button class="icon-close" id="closeCart" aria-label="Fechar carrinho">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Seu carrinho está vazio.</p></div>
+    <div class="drawer-bottom"><div class="total-line"><span>Subtotal</span><strong id="cartTotal">R$ 0,00</strong></div><p class="shipping-note">Frete calculado e confirmado no atendimento.</p><button class="btn btn-primary checkout-btn" id="checkoutBtn" disabled>FINALIZAR COMPRA</button><button class="continue-btn" id="continueShopping">Continuar comprando</button></div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutBackdrop">
+    <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="icon-close modal-close" id="closeCheckout" aria-label="Fechar">×</button>
+      <span class="eyebrow dark">QUASE LÁ!</span><h2 id="checkoutTitle">FINALIZAR PEDIDO</h2>
+      <div class="checkout-layout">
+        <div><h3>Dados de entrega</h3><form id="checkoutForm">
+          <label>Nome completo<input name="customer" required autocomplete="name" placeholder="Seu nome"></label>
+          <label>WhatsApp<input name="phone" required autocomplete="tel" placeholder="(00) 00000-0000"></label>
+          <label>Endereço completo<input name="address" required autocomplete="street-address" placeholder="Rua, número, bairro, cidade e CEP"></label>
+          <button class="btn btn-primary" type="submit">GERAR RESUMO PIX</button>
+        </form></div>
+        <div class="pix-panel"><h3>Resumo do pedido</h3><div id="checkoutSummary"></div><div class="pix-total"><span>Total demonstrativo</span><strong id="checkoutTotal">R$ 0,00</strong></div>
+          <div class="pix-demo-note">Demonstração: este QR Code e o código abaixo não recebem pagamentos reais.</div>
+          <img id="pixQr" class="pix-qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=DEMO-NAO-PAGAVEL" alt="QR Code Pix demonstrativo">
+          <label>Pix Copia e Cola (exemplo)<textarea id="pixCode" readonly rows="3">PIX_DEMO_NAO_PAGAVEL_HEYTOR_IMPORTS</textarea></label>
+          <button class="btn copy-btn" id="copyPix" type="button">COPIAR CÓDIGO</button>
+          <button class="btn whatsapp-order" id="sendReceipt" type="button">ENVIAR RESUMO NO WHATSAPP</button>
+          <p class="pix-feedback" id="pixFeedback" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
